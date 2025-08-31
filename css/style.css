@@ -1,0 +1,159 @@
+.a {
+    text-align: center;
+    padding-top: 20px;
+    text-transform: uppercase;
+    font-family: 'prague';
+    letter-spacing: 3px;
+}
+
+.b {
+    line-height: 35px;
+    letter-spacing: 1px;
+    word-spacing: 1px;
+    padding-right: 5px;
+    text-align: justify;
+}
+
+
+.img123 {
+    width: 80%;
+}
+
+@media(max-width:768px) {
+    .img123 {
+        width: 100%;
+        margin-top: 30px;
+    }
+}
+
+
+.c {
+    background: url(https://pn-paul.netlify.app/image/ffback2.png);
+    width: 100%;
+    height: 500px;
+    padding-top: 120px;
+    margin-top: 120px;
+
+}
+
+.d {
+    text-align: center;
+    line-height: 35px;
+    letter-spacing: 1px;
+    word-spacing: 1px;
+    padding-right: 5px;
+    color: white;
+}
+
+.e {
+    line-height: 40px;
+    letter-spacing: 1px;
+    word-spacing: 1px;
+    padding-right: 5px;
+    margin-top: 10px;
+    text-align: center;
+    color: white;
+}
+
+.weblogo {
+    width: 65px;
+}
+
+.navbar {
+    background: #00000082 !important;
+
+}
+
+.navbar-nav-li {
+    padding: 0 10px;
+}
+
+.navbar-nav li a {
+    color: #fff !important;
+    font-weight: lighter;
+    font-size: 15px
+}
+
+
+
+.moblogo {
+    display: none;
+}
+
+@media(max-width:768px) {
+    .moblogo {
+        display: block;
+
+    }
+
+    .weblogo {
+        display: none;
+    }
+}
+
+.banner {
+    background: url(https://pn-paul.netlify.app/image/ourimage.jpg);
+    width: 100%;
+    height: 600px;
+    background-size: cover;
+    background-position: center;
+}
+
+.banner h1 {
+    text-align: center;
+    font-size: 60px;
+    color: white;
+    position: relative;
+    top: 240px;
+    margin: auto;
+    width: 83%;
+    font-weight: 500;
+}
+
+.game {
+    background: url(https://pn-paul.netlify.app/image/gamebanner.jpg);
+    margin-top: 40px;
+    padding: 56px 10px;
+}
+
+.banner1 {
+    background: url(https://pn-paul.netlify.app/image/brands.jpg);
+    width: 100%;
+    height: 600px;
+    background-size: cover;
+    background-position: center;
+
+}
+
+
+.banner1 h1 {
+    text-align: center;
+    font-size: 60px;
+    color: white;
+    position: relative;
+    top: 240px;
+    margin: auto;
+    width: 83%;
+    font-weight: 500;
+}
+
+.banner2 {
+    background: url(https://pn-paul.netlify.app/image/new-our-team.jpg);
+    width: 100%;
+    height: 600px;
+    background-size: cover;
+    background-position: center;
+
+}
+
+
+.banner2 h1 {
+    text-align: center;
+    font-size: 60px;
+    color: white;
+    position: relative;
+    top: 240px;
+    margin: auto;
+    width: 83%;
+    font-weight: 500;
+}
